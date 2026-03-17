@@ -145,3 +145,20 @@ TODO: Your solution goes below
 - **Actual Result:** User sees a warning message about invalid credentials.
 - **Priority:** High
 - **Remarks:** This is a critical test case that verifies user is not able to login with wrong credential
+
+### Test Case 
+
+- **Test Case ID:** test-case-8
+- **Title:** Verify that the login is fails using empty username and empty passsword
+- **Pre-conditions:** The user does not provide a username and password. The user is on the login screen.
+- **Test Steps:** 
+  - 1. Open the login page
+  - 2. Verify that the username field is displayed and does not provide username
+  - 3. Verify that the password field is displayed and does not populate with a password
+  - 4. Verify that the login button is displayed and click on the login button.
+  - 5. Verify that the "Remember Me" checkbox is displayed
+  - 6. Verify that the "Forgot Password" link is displayed
+- **Expected Result:** The user sees a message stating that the missing/empty fields are required.
+- **Actual Result:** User sees a warning message about missing/empty fields being required.
+- **Priority:** High
+- **Remarks:** This is a critical test case that verifies user is not able to login with empty credential
